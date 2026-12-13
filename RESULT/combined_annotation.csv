@@ -1,0 +1,6 @@
+﻿Organism,Accession Number,Query Cover,BLAST Identity,E-value,Alignment Length (bp),Annotation Identity,Bit Score
+Homo sapiens,NM_000518.5,100%,100%,0,444,100%,821
+Pan paniscus,XM_003819029.5,100%,99.77%,0,444,99.77%,815
+Pan troglodytes,XM_508242.5,100%,99.77%,0,444,99.77%,815
+Gorilla gorilla,XM_019036164.3,100%,99.32%,0,444,99.32%,804
+Homo sapiens (Hb S-Wake variant),AY136510.1,100%,99.32%,0,444,99.32%,804

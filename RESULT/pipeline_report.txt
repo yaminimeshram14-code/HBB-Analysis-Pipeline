@@ -1,0 +1,14 @@
+HBB BIOINFORMATICS ANALYSIS PIPELINE
+------------------------------------
+
+SEQUENCE ANALYSIS
+Sequence Length: 444
+A: 88
+T: 107
+G: 136
+C: 113
+GC Content (%): 56.08
+
+BLAST ANNOTATION SUMMARY
+Total BLAST records: 5
+Matched annotation records: 5
